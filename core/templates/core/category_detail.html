@@ -1,0 +1,22 @@
+{%  extends 'core/base.html' %}
+{%  load static %}
+{%  block title %}Category Details{%  endblock  %}
+{%  block content %}
+
+<h1>Category Details</h1>
+<div class = "coldplay">
+    {% for post in posts  %}
+        <div class = "pandemic">
+        <a href = "{% url 'detail' post.slug  %}" class = "dragon">
+            <img src = "{{post.image.url}}" alt = "The image of the post" class = "photo">
+            <p class = "trex">{{post.title}}</p>
+            <p class = "geography">{{post.created_by}}</p>
+            <p class = "geography">{{post.created_at}}</p>
+        </a>
+        </div>
+    {%  endfor %}
+</div>
+
+
+
+{%  endblock  %}

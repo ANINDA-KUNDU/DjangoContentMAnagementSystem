@@ -1,0 +1,47 @@
+{%  extends 'core/base.html' %}
+{%  load static %}
+{%  block title  %}SignUp{%  endblock  %}
+{% block content  %}
+
+<h1>SignUp Page</h1>
+{%  if messages %}
+    {%  for message in messages %}
+            {%  if message.tags == 'success' %}
+                <p class = "pass">{{message}}</p>
+            {%  else %}
+                <p class = "fail">{{message}}</p>
+            {% endif  %}
+    {%   endfor %}
+{%  endif  %}
+
+
+<div class = "pipe">
+    <form method = "POST">
+        {% csrf_token  %}
+        <div>
+            <label class = "blocker">First Name</label>
+            <input type = "text" name = "first_name" class = "anchor">
+        </div>
+        <div>
+            <label>Last Name</label>
+            <input type = "text" name = "last_name" class = "anchor">
+        </div>
+        <div>
+            <label>Username</label>
+            <input type = "text" name = "username" class = "anchor">
+        </div>
+        <div>
+            <label>Email</label>
+            <input type = "email" name = "email" class = "anchor">
+        </div>
+        <div>
+            <label>Password</label>
+            <input type = "password" name = "password" class = "anchor">
+        </div>
+        <button type = "submit" class = "number">SignUp</button>
+        <p class = "sheet">If you alreday have an account<a href = '{% url "login"  %}'>Login</a></p>
+    </form>
+</div>
+
+
+{% endblock  %}

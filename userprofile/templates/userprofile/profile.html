@@ -1,0 +1,71 @@
+{% extends 'core/base.html'  %}
+{% load static  %}
+{% block title   %}{% endblock  %}
+{% block content   %}
+
+<h1 class = "delhi">Profile Page &nearr;</h1>
+
+{% if messages %}
+    {%  for message in messages  %}
+        {% if message.tags == 'success'  %}
+            <p class = "pass">{{message}}</p>
+        {%  else  %}
+            <p class = "fail">{{message}}</p>
+        {%  endif  %}
+    {%  endfor  %}
+{%  endif %}
+
+<div class = "scale">
+    <div class = "triangle">
+        <p class ="geometry">{{profiles.first_name}}</p>
+        <p class = "paper">{{profiles.last_name}}</p>
+        <p class = "theory">Role</p>
+        <p class = "practical">{{profiles.role}}</p>
+    </div>
+    <div class = "rectangle">
+        {%  if profiles.profile_image %}
+            <img src="{{profiles.profile_image.url}}" class = "heaven">
+        {% endif  %}
+    </div>
+    <div class = "square">
+        <div class = "compass">
+            <div class = "setsquare">
+                <p class = "pencil">Location</p>
+                <p class = "pen">{{profiles.location}}</p>
+            </div>
+            <div class = "setsquare">
+                <p class = "pencil">Date of Birth</p>
+                <p class = "pen">{{profiles.dob}}</p>
+            </div>
+        </div>
+        <div class = "compass">
+            <div class = "setsquare">
+                <p class = "pencil">Mobile Number</p>
+                <p class = "pen">{{profiles.mobile}}</p>
+            </div>
+            <div class = "setsquare">
+                <p class = "pencil">Number of Post</p>
+                <p class = "pen">{{posts.count}}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<a href = "{% url 'edit_profile' profiles.pk  %}"  class = "vivo">Edit Profile</a>
+
+
+<h1 class = "delhi">All the Post &nearr;</h1>
+<div class = "coldplay">
+    {% for post in posts  %}
+        <div class = "pandemic">
+        <a href = "{% url 'detail' post.slug  %}" class = "dragon">
+            <img src = "{{post.image.url}}" alt = "The image of the post" class = "photo">
+            <p class = "trex">{{post.title}}</p>
+            <p class = "geography">{{post.created_by}}</p>
+            <p class = "geography">{{post.created_at}}</p>
+        </a>
+        </div>
+    {%  endfor %}
+</div>
+
+
+{%  endblock  %}

@@ -1,0 +1,36 @@
+{% load static %}
+<header>
+    <nav>
+        <div>
+            <h1 class = "heading">anindaCMS</h1>
+        </div>
+        <div class = "pelican">
+            <ul class = "wings">
+                <a href = "{% url 'home'  %}" class = "wonder">Home</a>
+                <a href = "{% url 'create' %}" class = "steel">Create +</a>
+            </ul>
+        </div>
+        <div>
+            <ul class = "wings">
+                {% if user.is_authenticated %}
+                    <a href = "{% url 'logout'   %}" class = "monkey">Logout</a>
+                {%  else  %}
+                <a href = "{%  url 'signup' %}" class = "zoo">Signup</a>
+                <a href = "{% url 'login'  %}" class = "elephant">Login</a>
+                {% endif  %}
+            </ul>
+        </div>
+        <div>
+            <ul class = "wings">
+                {% if user.is_authenticated  %}
+                    <a href = "{%  url 'profile'  request.user.pk  %}" class = "iron">Profile</a>
+                {%  endif %}
+            </ul>
+        </div>
+        <div>
+            <ul class = "wings">
+                <a href = "{% url 'all_category'  %}" class = "micro">Category</a>
+            </ul>
+        </div>
+    </nav>
+</header>

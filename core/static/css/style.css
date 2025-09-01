@@ -1,0 +1,718 @@
+header{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+}
+.heading{
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 15px;
+    margin-left: 20px;
+    margin-right: 30px;
+}
+.heading:hover{
+    box-shadow: 1px 10px 10px 5px silver;
+}
+.pelican{
+    margin-left: 300px;
+}
+.wings{
+    margin-top: 30px;
+}
+.wonder{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right: 15px;
+    scroll-behavior: smooth;
+}
+.wonder:hover{
+    font-weight: bold;
+    margin-right: 30px;
+    margin-left: 30px;
+    scroll-behavior: smooth;
+    transition: 1.5s;
+}
+.steel{
+    text-decoration: none;
+    font-size: 20px;
+    scroll-behavior: smooth;
+    color: black;
+}
+.steel:hover{
+    font-weight: bold;
+    border: 2px solid navy;
+    border-radius: 30px;
+    padding: 15px;
+    margin-left: 25px;
+    margin-right: 25px;
+    transition: 0.5s;
+    scroll-behavior: smooth;
+}
+.zoo{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    scroll-behavior: smooth;
+}
+.zoo:hover{
+    color: white;
+    background-color: purple;
+    padding: 10px;
+    border: 2px #440344;
+    border-radius: 25px;
+    margin-right: 20px;
+    scroll-behavior: smooth;
+    transition: 1s;
+}
+.elephant{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    margin: 15px;
+    border: 2px solid green;
+    border-radius: 25px;
+    scroll-behavior: smooth;
+}
+.elephant:hover{
+    border: 2px solid green;
+    border-radius: 25px;
+    background-color: lightgreen;
+    margin-left: 20px;
+    margin-right: 20px;
+    scroll-behavior: smooth;
+    transition: 1s;
+}
+.monkey{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 2px solid firebrick;
+    border-radius: 25px;
+    margin: 15px;
+}
+.monkey:hover{
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 2px solid rgb(92, 4, 4);
+    background-color: red;
+    border-radius: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+    transition: 2s;
+    scroll-behavior: smooth;
+}
+.iron{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    scroll-behavior: smooth;
+}
+.iron:hover{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 2px solid #6c4803;
+    border-radius: 25px;
+    scroll-behavior: smooth;
+    transition: 1s;
+}
+.iron:hover::after{
+    content: "↗"
+}
+.micro{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    scroll-behavior: smooth;
+}
+.micro:hover{
+    border: 2px solid black;
+    border-radius: 25px;
+    transition: 1.5s;
+    padding-top: 15px;
+    padding-right: 25px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    font-weight: bold;
+    scroll-behavior:smooth;
+}
+.micro:hover::before{
+    content: "View ";
+}
+.space{
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.ship{
+    margin-top: 0px;
+    padding-top: 0px;
+    font-size: 61px;
+    font-weight: normal;
+}
+.mouse{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.keyboard{
+    border: 1px solid black;
+    height: 700px;
+    width: 600px;
+    border-radius: 30px;
+    margin: 20px;
+}
+.keyboard:hover{
+    box-shadow: 15px 30px 25px 20px #645c5c;
+}
+.tree{
+    margin-left: 15px;
+}
+.picture{
+    height: 450px;
+    width: 540px;
+    border-radius: 30px;
+    object-fit: cover;
+    margin-left: 28px;
+    margin-top: 20px;
+
+}
+.word{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+.letter{
+    margin-left: 15px;
+}
+.leaf{
+    text-decoration: none;
+    margin-left: 15px;
+    color: black;
+}
+.leaf:hover{
+    font-weight: bold;
+    border: 1px solid blue;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: purple;
+    color: white;
+}
+.section{
+    margin: 0px;
+    margin-left: 12px;
+
+}
+.section:hover{
+    background-color: skyblue;
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 20px;
+    width: 120px;
+}
+.book{
+    display: flex;
+}
+.exercise{
+    width: 1100px;
+}
+.city{
+    width: 870px;
+    height: 600px;
+    object-fit: cover;
+    margin-left: 70px;
+    border-radius: 30px;
+}
+.house{
+    margin: 15px;
+}
+.rose{
+    margin-left: 15px;
+    
+}
+.flat{
+    margin-left: 15px;
+}
+.laptop{
+    text-decoration: none;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 20px;
+    scroll-behavior: smooth;
+}
+.laptop:hover{
+    background-color: orange;
+    color: white;
+}
+.palmtop{
+    text-decoration: none;
+    color: black;
+    border: 2px solid red;
+    padding: 15px;
+    border-radius: 20px;
+    scroll-behavior: smooth;
+}
+.palmtop:hover{
+    background-color: firebrick;
+    color: white;
+}
+.box{
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 300px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.box:hover{
+    box-shadow: 1px 20px 15px 5px #554c4c;
+}
+.drawing{
+    height: 150px;
+    width: 250px;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+.man{
+    margin-left: 15px;
+}
+.woman{
+    margin-left: 15px;
+}
+.cover{
+    width: 540px;
+    border: 1px solid black;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 450px;
+}
+label{
+    display: block;
+    font-weight: bold;
+    text-align: left;
+    margin-left: 15px;
+}
+.bread {
+    width: 480px;
+    height: 30px;
+    padding: 15px;
+    margin-left: 15px;
+    border: 1px solid black;
+    border-radius: 30px;
+    display: block;
+}
+.tube{
+    padding-top: 15px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    border: 2px solid navy;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+.tube:hover{
+    background-color: navy;
+    color: white;
+}
+.delhi{
+    margin-left: 25px;
+}
+.scale{
+    display: flex;
+}  
+.triangle{
+    margin-left: 125px;
+    width: 350px;
+    padding: 10px;
+}
+.rectangle{
+    padding: 10px;
+}
+.heaven{
+    height: 400px;
+    width: 490px;
+    border-radius: 40px;
+    object-fit:cover;
+}
+.square{
+    width: 370px;
+    padding: 0px;
+    margin: 0px;
+}
+.compass{
+    display: flex;
+}
+.setsquare{
+    width: 180px;
+    margin: 5px;
+    border-radius: 25px;
+}
+.setsquare:hover{
+    box-shadow: 5px 15px 10px 10px whitesmoke;
+    border: 2px solid black;
+    scroll-behavior: smooth;
+}
+.pencil{
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 0px;
+}
+.pen{
+    margin-top: 0px;
+    margin-left: 10px;
+    font-size: 30px;
+}
+.geometry{
+    font-size: 50px;
+    margin-bottom: 0px;
+}
+.paper{
+    font-size: 50px;
+    margin-top: 0px;
+}
+.theory{
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+.practical{
+    font-size: 30px;
+    margin-top: 0px;
+}
+.computer{
+    width: 300px;
+}
+.fountain{
+    margin-left: 5px;
+    margin-top: 0px;
+    font-size: 30px;
+    width: 180px;
+    padding: 0px;
+    border: none;
+}
+.water{
+    margin-top: 0px;
+    font-size: 50px;
+    width: 300px;
+    border: none;
+}
+.mobile{
+    font-size: 40px;
+    margin-top: 0px;
+    width: 300px;
+    padding: 0px;
+    border: none;
+}
+.vivo{
+    text-decoration:none;
+    color: black;
+    font-size: 20px;
+    margin-left: 1200px;
+    scroll-behavior: smooth;
+}
+.vivo:hover{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: peachpuff;
+    border: 2px solid navy;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 1s;
+}
+.air{
+    background-color: white;
+    border: none;
+    font-size: 20px;
+    margin-left: 1200px;
+    scroll-behavior: smooth;
+}
+.air:hover{
+    padding: 15px 20px 15px 20px;
+    background-color: #ed9b04;
+    border: 2px solid black;
+    border-radius: 25px;
+    transition: 1s;
+}
+.pass{
+    background-color: rgb(6, 221, 6);
+    color: green;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.fail{
+    background-color: rgb(245, 117, 117);
+    border: 2px solid black;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.notebook{
+    display: flex;
+}
+.roof{
+    margin-left: 15px;
+    height: 70px;
+    width: 70px;
+    border-radius: 50px;
+    margin-left: 50px;
+}
+.chip{
+    margin-left: 20px;
+    margin-bottom: 0px;
+    padding: 0px;
+    font-weight: bold;
+}
+.pokemon{
+    margin-top: 0px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    padding-top: 0px;
+}
+.pandemic{
+    width: 500px;
+    height: 600px;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin: 15px;
+}
+.pandemic:hover{
+    box-shadow: 1px 20px 15px 5px #948080;
+}
+.photo{
+    width: 470px;
+    height: 450px;
+    border-radius: 30px;
+    padding: 15px;
+    object-fit: cover;
+}
+.dragon{
+    text-decoration: none;
+    color: black;
+}
+.coldplay{
+    display: flex;
+    flex-wrap:wrap;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.trex{
+    margin-left: 15px;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 0px;
+    padding: 0px;
+}
+.geography{
+    margin: 0px;
+    margin-left: 15px;
+}
+.hen{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    text-align: center;
+}
+.hen:hover{
+    font-weight: bold;
+    font-size: 30px;
+}
+.pipe{
+    border: 2px solid black;
+    width: 460px;
+    height: 510px;
+    border-radius: 30px;
+    margin-left: 470px;
+}
+.blocker{
+    display: block;
+    margin-top: 10px;
+    margin-left: 15px;
+}
+.anchor{
+    width: 420px;
+    height: 40px;
+    border-radius: 25px;
+    margin-left: 15px;
+    padding-left:15px;
+    margin-bottom: 15px;
+}
+.number{
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px 30px 15px 30px;
+    border-radius: 25px;
+    margin-left: 170px;
+    scroll-behavior: smooth;
+}
+.number:hover{
+    background-color: green;
+    color: white;
+    font-size: 18px;
+    scroll-behavior: smooth;
+    transition: 1s;
+}
+.sheet{
+    margin-left: 100px;
+}
+.tyre{
+    border: 2px solid black;
+    width: 460px;
+    border-radius: 30px;
+    margin-left: 450px;
+}
+.chair{
+    display: block;
+    margin-top: 20px;
+}
+.table{
+    width: 410px;
+    height: 40px;
+    border-radius: 25px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+    padding-left: 15px;
+}
+.chalk{
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    padding: 10px 25px 10px 25px;
+    border-radius: 25px;
+    margin-left: 180px;
+    scroll-behavior: smooth;
+}
+.chalk:hover{
+    background-color: violet;
+    color: white;
+    scroll-behavior: smooth;
+}
+.formula{
+    text-align: center;
+    margin-bottom: 0px;
+}
+.driver{
+    text-align:center;
+    margin-bottom: 30px;
+}
+.intel{
+    width: 460px;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin-left: 450px;
+}
+.max{
+    margin-top: 20px;
+}
+.cloud{
+    width: 410px;
+    height: 40px;
+    padding-left: 15px;
+    border-radius: 25px;
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+.storage{
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px 30px 10px 30px;
+    border-radius: 30px;
+    margin-left: 140px;
+    margin-bottom: 20px;
+    scroll-behavior: smooth;
+}
+.storage:hover{
+    background-color: whitesmoke;
+    font-weight: bold;
+    scroll-behavior: smooth;
+    transition: 1s;
+}
+.engine{
+    font-size: 50px;
+    text-align: center;
+}
+.mountain{
+    border: 2px solid black;
+    width: 450px;
+    border-radius: 30px;
+    margin-left: 450px;
+}
+.river{
+    margin-top: 20px;
+}
+.ocean{
+    width: 400px;
+    height: 40px;
+    border-radius: 25px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+    padding-left: 15px;
+}
+.egg{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 15px 30px 15px 30px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    margin-left: 130px;
+    scroll-behavior: smooth;
+}
+.egg:hover{
+    background-color: yellow;
+    transition: 1s;
+}
+.glass{
+    display: flex;
+    align-items: center;
+}
+.sun{
+    width: 400px;
+    margin-left: 120px;
+}
+.moon{
+    margin-left: 25px;
+}
+.mars{
+    margin-top: 80px;
+    margin-left: 200px;
+}
+.star{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+.star:hover{
+    font-weight: bold;
+}
+.coconut{
+    font-size: 25px;
+}
+.wall{
+    text-align: center;
+}

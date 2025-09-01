@@ -1,0 +1,59 @@
+{% extends 'core/base.html'  %}
+{%  load static  %}
+{%  block title  %}Detail{%  endblock  %}
+{%  block content  %}
+
+
+{% if messages  %}
+    {% for message in messages  %}
+        {% if message.tags == 'success'  %}
+            <p class = "pass">{{message}}</p>
+        {%  else %}
+            <p class = "fail">{{message}}</p>
+        {% endif  %}
+    {% endfor  %}
+{% endif   %}
+
+
+<div class = "book">
+    <div class = "exercise">
+        <h1>{{details.title}}</h1>
+        <div class = "notebook">
+            <div>
+                {% if profile and profile.profile_image %}
+                <a href = "{% url 'profile' profile.pk  %}">
+                    <img src="{{ profile.profile_image.url }}" alt = "The profile picture of the Creator" class = "roof">
+                </a>
+                {% endif %}
+                </div>
+                <div>
+                    <p class = "chip">{{profile.first_name}} - {{profile.last_name}}</p>
+                    <p class = "pokemon">{{profile.role}}</p>
+                </div>
+            </div>
+        
+        <img src = "{{details.image.url}}" alt = "This is the picture of the post" class = "city">
+        <p class = "house">{{details.body | safe}}</p>
+        <hr>
+        <p class = "rose"><strong>Category:</strong>{{details.category}}</p>
+        <p class = "flat">{{details.created_at | timesince}} ago</p>
+        <p class = "flat">{{details.modified_at}}</p>
+        <a href = "{% url 'update_post' details.slug  %}" class = "laptop">Update Post</a>
+        <a href = "{% url 'delete' details.slug  %}" class = "palmtop">Delete</a>
+    </div>
+    <div class = "note">
+        <h1>Recent Posts</h1>
+        {% for post in posts  %}
+            <div class = "box">
+                <img src = "{{post.image.url}}" alt = "This is the picture" class = "drawing">
+                <p class = "man">{{post.title}}</p>
+                <p class = "woman">{{post.body | truncatechars:50| striptags }}</p>
+                <a href = "{% url 'detail' post.slug  %}" class = "leaf">View</a>
+            </div>
+        {%  endfor  %}
+    </div>
+</div>
+
+
+
+{%    endblock   %}

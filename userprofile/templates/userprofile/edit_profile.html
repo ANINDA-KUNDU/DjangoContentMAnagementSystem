@@ -1,0 +1,50 @@
+{%  extends 'core/base.html' %}
+{% load static  %}
+{% block  title  %}Edit Profile{%  endblock %}
+{% block content %}
+
+<h1 class = "delhi">Edit Profile</h1>
+
+<form method = "POST" enctype = "multipart/form-data">
+    {% csrf_token  %}
+    <div class = "scale">
+        <div class = "triangle">
+            <p class = "theory">Name</p>
+            <input type = "text" name = "first_name" class = "water" value = "{{edit.first_name}}">
+            <br>
+            <input type = "text" name = "last_name" class = "water" value = "{{edit.last_name}}">
+            <p class = "theory">Role</p>
+            <input type = "text" name = "role" class = "mobile" value = "{{edit.role}}">
+        </div>
+        <div class = "rectangle">
+            {%  if edit.profile_image %}
+                <img src="{{edit.profile_image.url}}" class = "heaven">
+            {%  endif %}
+            <br>
+            <input type = "file" name = "profile_image" class = "computer" value = "{{edit.profile_image}}">
+        </div>
+        <div class = "square">
+            <div class = "compass">
+                <div class = "setsquare">
+                    <p class = "pencil">Location</p>
+                    <input type="text" name = "location" class = "fountain" value = "{{edit.location}}">
+                </div>
+                <div class = "setsquare">
+                    <p class = "pencil">Date of Birth</p>
+                    <input type = "date" name = "dob" class = "fountain" value = "{{edit.dob}}">
+                </div>
+            </div>
+            <div class = "compass">
+                <div class = "setsquare">
+                    <p class = "pencil">Mobile Number</p>
+                    <input type = "number" name = "mobile_number" class = "fountain" value = "{{edit.mobile}}">
+                </div>
+            </div>
+        </div>
+    </div>
+    <button type = "submit" class = "air">Edit Complete</button>
+</form>
+
+
+
+{%  endblock  %}

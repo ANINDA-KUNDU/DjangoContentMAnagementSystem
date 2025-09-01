@@ -1,0 +1,30 @@
+{% extends 'core/base.html'   %}
+{% load static   %}
+{% block title   %}Create Post{% endblock  %}
+{% block header  %}{{form.media}}{% endblock  %}
+{% block content  %}
+
+
+{% if messages %}
+    {%  for message in messages  %}
+        {% if message.tags == 'error'  %}
+            <p class = "pass">{{message}}</p>
+        {% else  %}
+            <p class = "fail">{{message}}</p>
+        {%  endif  %}
+    {%  endfor  %}
+{% endif  %}
+
+<div class = "cover">
+    <form method = "POST" enctype = "multipart/form-data">
+        <h1>Create Post</h1>
+        {% csrf_token  %}
+        {{form.media}}
+        {{form.as_p}}   
+        <button type = "submit" class = "tube">Create Post</button>
+
+    </form>
+</div>
+
+
+{%  endblock  %}
